@@ -3,8 +3,6 @@ cat > README.md <<'EOF'
 
 Static portfolio site (HTML/CSS/JS).
 
-Open index.html in a browser or enable GitHub Pages to publish the site.
-
 ## Run locally
 Open `index.html` in a browser.
 
