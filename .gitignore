@@ -1,0 +1,17 @@
+cat > .gitignore <<'EOF'
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node / build artifacts (if you ever add node tooling)
+node_modules/
+dist/
+build/
+
+# Editor configs
+.vscode/
+.idea/
+
+# Environment files
+.env
+EOF
